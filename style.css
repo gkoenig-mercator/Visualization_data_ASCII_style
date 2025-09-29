@@ -1,0 +1,53 @@
+body {
+  background: #0d0d0d;
+  color: #00ff00;
+  font-family: monospace;
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#terminal {
+  background: #000;
+  width: 80%;
+  height: 80%;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #00ff00;
+  overflow-y: auto;
+  white-space: pre-wrap;
+}
+
+.line {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.prompt {
+  color: #00ff00;
+  margin-right: 5px;
+}
+
+.input {
+  flex: 1;
+  outline: none;
+  border: none;
+  background: transparent;
+  color: #00ff00;
+  font-family: monospace;
+  font-size: 1em;
+}
+
+.output {
+  margin-left: 1.5em;
+  margin-bottom: 10px;
+  color: #00ff00;
+}
+
+::selection {
+  background: #00ff00;
+  color: #000;
+}
