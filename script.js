@@ -11,7 +11,7 @@ const tempPlot = `
   +0.6 °C |                                             *
   +0.4 °C |                                        *
   +0.2 °C |                             * * *
-  0.0 °C |* *         *   *      *           *
+   0.0 °C |* *         *   *      *           *
   -0.2 °C |   *     *       *
   -0.4 °C |                       *
   -0.6 °C |
@@ -46,7 +46,7 @@ const co2Plot = `
 `;
 
 const responses = {
-  help: "Available commands:\n  plot co2\n - plot temperature \n - help",
+  help: "Available commands:\n  - plot co2\n - plot temperature \n - help",
   "plot co2": co2Plot,
   "plot temperature": tempPlot
 };
@@ -79,5 +79,16 @@ commandInput.addEventListener('keydown', function(event) {
 });
 
 // Starting messages
-printLine("Welcome to the Future Observatory!");
-printLine("Type 'help' to see available and commands.");
+printLine(`
+           _____  _____ _____ _____
+    /\    / ____|/ ____|_   _|_   _|
+   /  \  | (___ | |      | |   | |  _ __   __ _
+  / /\ \  \___ \| |      | |   | | | '_ \ / _\` |
+ / ____ \ ____) | |____ _| |_ _| |_| | | | (_| |
+/_/    \_\_____/ \_____|_____|_____|_| |_|\__, |
+                                           __/ |
+                                          |___/
+
+
+`);
+printLine("Type 'help' to see the list of plots and their context :).");
